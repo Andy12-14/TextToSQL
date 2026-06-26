@@ -1,0 +1,26 @@
+{
+    "quel est la pension moyenne par communes ?": {
+        "original_question": "Quel est la pension moyenne par communes ?",
+        "generated_sql": "SELECT\n  communes,\n  AVG(monthly_pension_fcfa) AS pension_moyenne\nFROM\n  retirees_abidjan\nGROUP BY\n  communes\nORDER BY\n  communes;",
+        "output_summary": "Voici la pension moyenne par commune, classée de la plus élevée à la moins élevée, pour faciliter la lecture :\n\n*   **Marcory :** 188 561,61 FCFA\n*   **Abobo :** 188 359,13 FCFA\n*   **Cocody :** 188 349,39 FCFA\n*   **Yopougon :** 187 153,96 FCFA\n\nEn résumé, la commune de Marcory affiche la pension moyenne la plus élevée, tandis que Yopougon présente la plus basse parmi celles listées. L'écart entre la plus haute et la plus basse est d'environ 1 400 FCFA.",
+        "metadata": {
+            "prompt_tokens": 472,
+            "candidate_tokens": 219,
+            "total_tokens": 874,
+            "execution_time_seconds": 4.338,
+            "timestamp": "2026-06-19 11:48:38"
+        }
+    },
+    "quel est l'age moyen par commune": {
+        "original_question": "quel est l'age moyen par commune",
+        "generated_sql": "SELECT\n  communes,\n  AVG(age) AS average_age\nFROM\n  retirees_abidjan\nGROUP BY\n  communes;",
+        "output_summary": "Voici l'âge moyen des clients par commune :\n\n*   **Abobo** : 72.51 ans\n*   **Cocody** : 72.54 ans\n*   **Marcory** : 72.53 ans\n*   **Yopougon** : 72.46 ans",
+        "metadata": {
+            "prompt_tokens": 827,
+            "candidate_tokens": 112,
+            "total_tokens": 1050,
+            "execution_time_seconds": 8.616,
+            "timestamp": "2026-06-19 12:08:32"
+        }
+    }
+}

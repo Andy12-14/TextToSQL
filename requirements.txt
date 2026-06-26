@@ -1,0 +1,6 @@
+pandas
+google-genai
+mistralai
+sqlalchemy 
+psycopg2-binary
+python-dotenv
